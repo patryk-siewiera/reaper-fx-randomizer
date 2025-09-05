@@ -2,6 +2,7 @@
 
 A simple, built-in UI tool for REAPER to randomize FX parameters without external libraries.
 
+![demo.gif](demo.gif)
 ---
 
 ## Features
